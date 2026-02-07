@@ -1,0 +1,25 @@
+/* Responsive korar techniques: */
+/* 1. Web first design */
+/* laptop device */
+@media screen and (max-width:1200px) {
+    
+}
+
+/* tablet device */
+@media screen and (max-width:992px) {
+    
+}
+
+/* big mobile device */
+@media screen and (max-width:768px) {
+    
+}
+/* normal device */
+@media screen and (max-width:576px) {
+    
+}
+
+/* 2. Device specific responsive design  */
+@media screen and (min-width:576px) and (max-width:992px) {
+    
+}
